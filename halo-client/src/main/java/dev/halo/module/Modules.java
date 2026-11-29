@@ -713,7 +713,7 @@ public final class Modules {
             HitSfx h = ModuleManager.HITSFX;
             var mc = mc();
             if (h == null || !h.enabled || mc.player == null) return;
-            mc.player.playSound(SOUNDS[h.sound.index], SoundCategory.PLAYERS, 1f, h.pitch.f());
+       mc.player.playSound(SOUNDS[h.sound.index], 1f, h.pitch.f());
         }
     }
 
