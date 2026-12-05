@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "torn",
+  "version": "${version}",
+  "name": "Torn",
+  "description": "A modular, configurable Minecraft client-side utility and visual suite.",
+  "authors": ["Torn Development"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.torn.client.TornClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
